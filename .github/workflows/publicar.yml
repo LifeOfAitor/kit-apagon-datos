@@ -29,7 +29,7 @@ concurrency:
 
 env:
   # Commit of LifeOfAitor/kit-apagon whose generator and scripts publish the data. Changed on purpose only.
-  GENERATOR_COMMIT: f8e1e24b7e2febfb459096bd67a3a8937fc0c610
+  GENERATOR_COMMIT: b11d7c106389a0ab14d92c7a8406c7dbad612be4
   PMTILES_VERSION: 1.31.2
   # SHA-256 that GitHub records for go-pmtiles_1.31.2_Linux_x86_64.tar.gz in its official release.
   PMTILES_SHA256: 3ed7dbf4ec2e6dfe5e25b6f70d1ffc932729f93c86db353bf514dd71010a312f
